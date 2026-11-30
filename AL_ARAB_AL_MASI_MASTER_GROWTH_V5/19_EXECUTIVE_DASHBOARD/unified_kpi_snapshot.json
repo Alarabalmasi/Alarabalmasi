@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-11-30T13:33:00+03:00",
+  "singleSourceOfTruth": {
+    "executiveGoogleSheetId": "1GtRjDlzEBy62EOjMBV9Zeyuj5vS-aR_hxlPtK2M_e1w",
+    "currentExecutiveDecision": "لا تُزاد الميزانية قبل تسمية المالكين وتفعيل القياس وتدقيق البيانات.",
+    "verifiedJuneNetPayoutsSar": 29904.25,
+    "reportedJuneGrossRevenueSar": 39431.25,
+    "unreconciledUndatedTransactionSar": 6339.46
+  },
+  "catalogHealth": {
+    "totalSitemapUrlsCrawled": 142,
+    "http200Count": 141,
+    "http404Count": 1,
+    "activeProductsCount": 82,
+    "p0VariantUuidBugAffectedProducts": 72,
+    "totalStockUnitsLockedByP0Bug": 51801,
+    "p1EmptySizeOptionProducts": 12
+  },
+  "searchConsoleBaseline": {
+    "totalImpressions": 32190,
+    "totalClicks": 532,
+    "mobileImpressions": 27055,
+    "mobileClicks": 446,
+    "mobileCtrPct": 1.65,
+    "mobileAvgPosition": 7.68
+  },
+  "trackingAudit": {
+    "gtmContainerId": "GTM-MBRWCMKS",
+    "ga4IdsFoundInGtm": [
+      "G-70MSN45X9X",
+      "G-QMKCHGQ3W9",
+      "G-W83WXD138P"
+    ],
+    "googleAdsConversionId": "AW-17114107099",
+    "snapPixelId": "29946ff7-210f-4ce7-8d34-8aae4148e8bd",
+    "tiktokPixelId": "DBUCL7RC77UB463C5UO0",
+    "posthogProject744869Present": false
+  }
+}
