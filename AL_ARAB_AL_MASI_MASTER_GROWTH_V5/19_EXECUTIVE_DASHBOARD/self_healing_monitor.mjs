@@ -21,7 +21,14 @@ async function runHealthCheck() {
   // 2. فحص استجابة المتغيرات للمنتج المرجعي (الثوب الشتوي الأسود القلاب)
   const prodRes = await fetch('https://alarabalmasi.com/products/thobe-al-arab-black-heavy-winter-qallab');
   const prodHtml = await prodRes.text();
-  const hasHotfix = prodHtml.includes('__hydrate__') || !prodHtml.includes('"options": null');
+  let ssrOptionsCount = 0;
+  const pIdx = prodHtml.indexOf('window.productObj = ');
+  if (pIdx !== -1) {
+    const pEnd = prodHtml.indexOf(';</script>', pIdx);
+    const pObj = JSON.parse(prodHtml.slice(pIdx + 20, pEnd));
+    ssrOptionsCount = Array.isArray(pObj.options) ? pObj.options.length : 0;
+  }
+  const hasHotfix = prodHtml.includes('__hydrate__') || ssrOptionsCount > 0;
   const uuidRes = await fetch(`https://alarabalmasi.com/api/v1/products/${TARGET_PRODUCT_ID}/options`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
