@@ -195,18 +195,36 @@ body .badge-name {
 /* 5. Touch Targets & Header Controls + Announcement Bar Overlap Fix */
 body .announcement-bar {
   position: relative;
-  padding-left: 42px !important;
-  padding-right: 42px !important;
+  padding-inline: 4px !important;
+}
+
+body .announcement-bar .container {
+  position: relative !important;
+  padding-inline: 46px !important;
+}
+
+body .announcement-bar .announcement-text {
+  padding-inline: 4px !important;
+  font-size: 12px !important;
+  line-height: 1.45 !important;
 }
 
 body .announcement-bar .close,
 body .announcement-bar button,
+body .announcement-bar .ab-close,
 body .announcement-bar [class*="close"] {
   position: absolute !important;
-  left: 8px !important;
+  left: 6px !important;
   right: auto !important;
   top: 50% !important;
   transform: translateY(-50%) !important;
+  width: 28px !important;
+  height: 28px !important;
+  min-width: 28px !important;
+  min-height: 28px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   z-index: 3;
 }
 
