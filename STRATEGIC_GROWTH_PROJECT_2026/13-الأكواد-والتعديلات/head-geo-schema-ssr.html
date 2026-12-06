@@ -1,0 +1,112 @@
+<!-- Paste once inside Zid Dashboard > Settings > Additional Codes in Header (<head>) -->
+<!-- NOTE: After pasting here, remove injectGeoSchema() from custom-scripts.js so JSON-LD renders natively in SSR HTML for GPTBot, ClaudeBot, PerplexityBot, and Googlebot without duplication -->
+<script id="am-geo-schema" type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ClothingStore",
+      "@id": "https://alarabalmasi.com/#store",
+      "parentOrganization": { "@id": "https://alarabalmasi.com/#organization" },
+      "name": "العرب الماسي | Al Arab Al Masi",
+      "legalName": "مؤسسة العرب الماسي للتجارة",
+      "alternateName": ["العرب الماسي", "مؤسسة العرب الماسي للتجارة", "Al Arab Almasi"],
+      "url": "https://alarabalmasi.com/",
+      "telephone": "+966539939570",
+      "email": "alarabmsa1@gmail.com",
+      "priceRange": "SAR 13 - SAR 560",
+      "currenciesAccepted": "SAR",
+      "paymentAccepted": "Mada, Visa, MasterCard, Apple Pay, Tamara",
+      "taxID": "312669206500003",
+      "brand": [{ "@type": "Brand", "name": "ثوب العرب" }],
+      "identifier": [
+        { "@type": "PropertyValue", "propertyID": "Saudi Unified National Number", "value": "7015089399" },
+        { "@type": "PropertyValue", "propertyID": "Saudi Commercial Registration", "value": "4030113177" },
+        { "@type": "PropertyValue", "propertyID": "Saudi Business Center E-Commerce Certificate", "value": "0000341910", "url": "https://eauthenticate.saudibusiness.gov.sa/certificate-details/0000341910" },
+        { "@type": "PropertyValue", "propertyID": "Registered Trademark (Class 25)", "value": "TM-01-00-34943-26" }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/Alarabalmasi",
+        "https://twitter.com/alarabalmasi",
+        "https://www.snapchat.com/add/Alarabalmasi",
+        "https://www.tiktok.com/@alarabalmasi",
+        "https://eauthenticate.saudibusiness.gov.sa/certificate-details/0000341910"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "شارع وهيب بن عمير، حي السامر، أمام قاعة الرفيدي",
+        "addressLocality": "جدة",
+        "addressRegion": "مكة المكرمة",
+        "postalCode": "23462",
+        "addressCountry": "SA"
+      },
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "@id": "https://alarabalmasi.com/#return-policy",
+        "applicableCountry": "SA",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+        "merchantReturnDays": 10,
+        "returnMethod": ["https://schema.org/ReturnByMail", "https://schema.org/ReturnInStore"],
+        "returnFees": "https://schema.org/FreeReturn",
+        "refundType": "https://schema.org/FullRefund",
+        "itemCondition": "https://schema.org/NewCondition",
+        "merchantReturnLink": "https://alarabalmasi.com/pages/refund-exchange-policy"
+      },
+      "department": [
+        {
+          "@type": "MensClothingStore",
+          "@id": "https://alarabalmasi.com/#branch-alsalem-samer",
+          "name": "مركز السالم للمستلزمات الرجالية — حي السامر",
+          "url": "https://alarabalmasi.com/pages/alsalem-menswear-jeddah",
+          "telephone": "+966539939530",
+          "priceRange": "SAR 13 - SAR 560",
+          "address": { "@type": "PostalAddress", "streetAddress": "شارع وهيب بن عمير، حي السامر، أمام قاعة الرفيدي", "addressLocality": "جدة", "addressRegion": "مكة المكرمة", "postalCode": "23462", "addressCountry": "SA" },
+          "geo": { "@type": "GeoCoordinates", "latitude": 21.5893124, "longitude": 39.2376561 },
+          "hasMap": "https://www.google.com/maps/place/21.5893124,39.2376561",
+          "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday"], "opens": "09:30", "closes": "15:30" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday"], "opens": "16:00", "closes": "23:59" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday"], "opens": "09:30", "closes": "15:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday", "Saturday"], "opens": "09:30", "closes": "23:59" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday"], "opens": "16:00", "closes": "23:59" }
+          ]
+        },
+        {
+          "@type": "MensClothingStore",
+          "@id": "https://alarabalmasi.com/#branch-aldaffah-samer",
+          "name": "مركز الدفة للمستلزمات الرجالية — حي السامر",
+          "url": "https://alarabalmasi.com/pages/aldaffah-al-samer-jeddah",
+          "telephone": "+966561560303",
+          "priceRange": "SAR 13 - SAR 560",
+          "address": { "@type": "PostalAddress", "streetAddress": "شارع وهيب بن عمير، حي السامر، بجوار بنك البلاد", "addressLocality": "جدة", "addressRegion": "مكة المكرمة", "addressCountry": "SA" },
+          "geo": { "@type": "GeoCoordinates", "latitude": 21.5911511, "longitude": 39.2365084 },
+          "hasMap": "https://www.google.com/maps/place/21.5911511,39.2365084",
+          "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "10:00", "closes": "14:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "16:00", "closes": "23:59" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday"], "opens": "10:00", "closes": "14:00" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "15:30", "closes": "23:59" }
+          ]
+        },
+        {
+          "@type": "MensClothingStore",
+          "@id": "https://alarabalmasi.com/#branch-aldaffah-marjan",
+          "name": "مركز الدفة للمستلزمات الرجالية — سوق المرجان",
+          "url": "https://alarabalmasi.com/pages/aldaffah-al-safa-marjan-jeddah",
+          "telephone": "+966558977126",
+          "priceRange": "SAR 13 - SAR 560",
+          "address": { "@type": "PostalAddress", "streetAddress": "حي الصفا، سوق المرجان، بوابة 2، محل رقم 205", "addressLocality": "جدة", "addressRegion": "مكة المكرمة", "addressCountry": "SA" },
+          "geo": { "@type": "GeoCoordinates", "latitude": 21.5802312, "longitude": 39.2233659 },
+          "hasMap": "https://www.google.com/maps/place/21.5802312,39.2233659",
+          "openingHoursSpecification": [
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday"], "opens": "10:00", "closes": "12:30" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Sunday", "Monday", "Tuesday"], "opens": "16:00", "closes": "23:59" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Wednesday", "Thursday", "Saturday"], "opens": "10:00", "closes": "23:59" },
+            { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Friday", "Saturday"], "opens": "15:30", "closes": "23:59" }
+          ]
+        }
+      ]
+    }
+  ]
+}
+</script>

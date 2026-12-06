@@ -1,0 +1,35 @@
+source_path,redirect_type,target_path,gsc_clicks,gsc_impressions,reason
+/products/طاقية-الدفة,301,/categories/1325322/mens-watches-luxury-gift-sets,15,461,GSC 404 Top URL -> Accessories/Caps category
+/products/mens-moroccan-jalabiya,301,/categories/1430043/sleep-jalabiyas-emirati-shirts,14,470,GSC 404 Top URL -> Jalabiyas & Sleepwear category
+/products/premium-emirati-mens-jalabiya,301,/categories/1430043/sleep-jalabiyas-emirati-shirts,14,1205,GSC 404 Top URL -> Jalabiyas & Sleepwear category
+/products/premium-emirati-kids-jalabiya-multi-colors,301,/categories/1430043/sleep-jalabiyas-emirati-shirts,6,137,GSC 404 -> Jalabiyas & Sleepwear category
+/products/شماغ-ابيض-المراسيم,301,/products/غترة-المراسيم-سويسري,4,392,GSC 404 -> Live Al-Maraseem Swiss product
+/products/moroccan-boys-jalabiya-with-hood,301,/categories/1430043/sleep-jalabiyas-emirati-shirts,3,180,GSC 404 -> Jalabiyas category
+/products/premium-moroccan-mens-hooded-jalabiya,301,/categories/1430043/sleep-jalabiyas-emirati-shirts,3,79,GSC 404 -> Jalabiyas category
+/products/locarno-boxer-egyptian-cotton-colored,301,/categories/1387865/mens-cotton-underwear,3,12,GSC 404 -> Men's cotton underwear category
+/products/mens-embroidered-sederi-luxury,301,/categories/1325332/sadiriyat-luxury-collection,2,44,GSC 404 -> Sadiriyat & Mishlah category
+/products/مشلح-او-سديري-مطرز-خاص,301,/categories/1325332/sadiriyat-luxury-collection,0,0,Legacy 404 from sitemap -> Sadiriyat & Mishlah category
+/products/syrian-wool-iqal-muraz-t3,301,/categories/1325316/shemaghs-ghutras-shawls-collection,0,100,GSC 404 -> Shemaghs & Accessories
+/products/luxury-gold-pen-royal-design,301,/products/luxury-silver-pen-formal-design,0,90,GSC 404 -> Closest live pen product
+/products/classic-luxury-silver-pen,301,/products/luxury-silver-pen-formal-design,0,38,GSC 404 -> Live silver pen product
+/products/moroccan-boys-jalabiya-embroidered,301,/categories/1430043/sleep-jalabiyas-emirati-shirts,0,29,GSC 404 -> Jalabiyas category
+/products/syrian-mesh-tagiya-white-free-size,301,/categories/1325316/shemaghs-ghutras-shawls-collection,0,47,GSC 404 -> Shemaghs & Headwear
+/pages/116550,301,/pages/faq,0,21,Legacy numeric page ID -> FAQ or Shipping policy
+/products/لاب-كوت,301,/products/man-scrubs-%D8%B3%D9%83%D8%B1%D8%A7%D8%A8-%D8%B7%D8%A8%D9%8A-%D8%B1%D8%AC%D8%A7%D9%84%D9%8A-%D9%86%D8%B3%D8%A7%D8%A6%D9%8A,0,20,GSC 404 -> Medical scrubs product
+/products/boys-colored-sleep-jalabiya-plain,301,/categories/1430043/sleep-jalabiyas-emirati-shirts,0,18,GSC 404 -> Jalabiyas category
+/blogs/post-ba98c9,301,/blogs,0,18,Deleted blog post -> Blog hub
+/products/stylish-boys-pen-school-lightweight,301,/products/boys-silver-pen-luxury-kids,0,13,GSC 404 -> Live boys pen
+/products/boys-kids-white-shemagh-soft,301,/products/-boys-kids-red-shemagh-premium,0,11,GSC 404 -> Boys shemagh
+/products/american-jumbo-bath,301,/categories/,0,11,GSC 404 -> Categories hub
+/products/boys-formal-embroidered-sederi,301,/categories/1325332/sadiriyat-luxury-collection,0,7,GSC 404 -> Sadiriyat category
+/products/american-bath-towel,301,/categories/,0,4,GSC 404 -> Categories hub
+/products/ivory-beige-luxury-rosary,301,/categories/1325322/mens-watches-luxury-gift-sets,0,3,GSC 404 -> Accessories category
+/products/luxury-gold-cufflink-royal,301,/categories/1325322/mens-watches-luxury-gift-sets,0,2,GSC 404 -> Accessories category
+/products/syrian-igal-maraz-wool-nathsha-t1,301,/categories/1325316/shemaghs-ghutras-shawls-collection,0,1,GSC 404 -> Shemaghs category
+/products/luxury-red-shemagh-boys-youth-edition,301,/products/-boys-kids-red-shemagh-premium,0,1,GSC 404 -> Live boys red shemagh
+/products/silver-stone-cufflink,301,/categories/1325322/mens-watches-luxury-gift-sets,0,1,GSC 404 -> Accessories category
+/products/غترة-بروجية-شتوية-بيج-مطرزة-رجالي-تطريز-4,301,/products/brogeh-winter-beige-embroidered,0,0,Sitemap 301 cleanup -> Re-save live product so sitemap updates
+/pages/116548,301,/pages/thob-size-guide-dalil-maqasat,56,3574,Upgrade Zid 302 -> Permanent 301 + update internal links
+/pages/116549,301,/pages/branches,2,134,Upgrade Zid 302 -> Permanent 301
+/pages/104234,301,/pages/about-us,1,21,Upgrade Zid 302 -> Permanent 301
+/pages/116207,301,/pages/faq,0,16,Upgrade Zid 302 -> Permanent 301

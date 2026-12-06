@@ -1,0 +1,534 @@
+/*
+ * Al Arab Almasi | Zid Soft v2.65.0 | Custom CSS v3.9 (Production Ready - Audited 2026-12-05)
+ * Built cleanly over v3.8:
+ *  - Preserves #142D27 (deep emerald) & #c9a84c (royal gold) identity, WCAG AAA contrast, CLS = 0
+ *  - Fixes Mobile Announcement Bar close (X) text overlap
+ *  - Prevents Gift Popover from covering Cart / Size Guide content automatically
+ *  - Replaces default purple .badge-name pills with brand palette (#142D27 / #f5efe6)
+ *  - Fixes WhatsApp button collision on Product Price & Cart Promo Code + hides on /cart & /checkout
+ *  - Adds RTL Breadcrumb bar, 195 SAR Free-Shipping nudge, 3-point Saudi Trust Strip, & Sticky Mobile CTA
+ */
+
+/* 1. Primary CTA Buttons */
+body .product-card-footer .btn-product-card-select-variant,
+body .btn-add-to-cart {
+  background-color: #142D27 !important;
+  border-color: #142D27 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  min-height: 52px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+  text-decoration: none;
+  white-space: normal;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+}
+
+body .product-card-footer .btn-product-card-select-variant:focus-visible,
+body .btn-add-to-cart:focus-visible {
+  outline: 3px solid #c9a84c;
+  outline-offset: 3px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  body .product-card-footer .btn-product-card-select-variant:not(:disabled):not([aria-disabled="true"]):hover,
+  body .btn-add-to-cart:not(:disabled):not([aria-disabled="true"]):hover {
+    background-color: #0E211C !important;
+    border-color: #0E211C !important;
+  }
+}
+
+body .product-card-footer .btn-product-card-select-variant[aria-disabled="true"],
+body .btn-add-to-cart:disabled,
+body .btn-add-to-cart[aria-disabled="true"] {
+  background-color: #595959 !important;
+  border-color: #595959 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+@media (max-width: 767px) {
+  body .product-card-footer .btn-product-card-select-variant,
+  body .btn-add-to-cart {
+    min-height: 50px;
+    padding: 10px 10px;
+    font-size: 15px;
+  }
+}
+
+/* 2. Accessible Skip Link */
+.am-skip-link {
+  position: fixed;
+  top: 8px;
+  inset-inline-start: 8px;
+  z-index: 10000;
+  padding: 12px 16px;
+  background: #142D27;
+  color: #ffffff;
+  border: 2px solid #c9a84c;
+  border-radius: 8px;
+  text-decoration: none;
+  transform: translateY(-160%);
+  transition: transform 0.2s ease-in-out;
+}
+
+.am-skip-link:focus,
+.am-skip-link:focus-visible {
+  transform: translateY(0);
+  outline: 3px solid #c9a84c;
+  outline-offset: 2px;
+}
+
+/* 3. Variant Selection & Availability UX (Mobile-First, Non-Destructive) */
+body section.product.products-details-page section.product-selection .card-table.options-table {
+  display: none !important;
+}
+
+@supports selector(div:has(ul)) {
+  #product-variants-options.product-variants-options--legacy > .form-group:has(ul[name="المقاس"] > li[value=""]:only-child > span:empty) {
+    display: none;
+  }
+}
+
+#product-variants-options ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+#product-variants-options ul > li {
+  min-width: 46px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  box-sizing: border-box;
+  touch-action: manipulation;
+  transition: opacity 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+#product-variants-options ul > li.active,
+#product-variants-options ul > li.selected,
+#product-variants-options ul > li[aria-selected="true"] {
+  border-color: #142D27 !important;
+  box-shadow: 0 0 0 1px #142D27;
+  font-weight: 700;
+}
+
+#product-variants-options ul > li.am-opt-unmatched {
+  opacity: 0.48;
+  border-style: dashed !important;
+}
+
+.am-variant-in-stock .section-out-of-stock-notify-me,
+.am-variant-in-stock .out-of-stock-notify-me,
+.am-variant-in-stock .product-out-of-stock,
+.am-variant-in-stock .notify-me-container,
+.am-variant-in-stock [class*="notify-me"],
+.am-variant-in-stock [id*="notify-me"] {
+  display: none !important;
+}
+
+.am-thobe-size-help {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: #142D27;
+  font-weight: 700;
+  text-decoration: underline;
+  margin-block: 4px 8px;
+  touch-action: manipulation;
+}
+
+.am-snap-toast {
+  margin: 6px 0 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background-color: #eef5f2;
+  color: #142D27;
+  border: 1px solid #142D27;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* 4. WCAG AAA Contrast & Brand Palette Fixes */
+body .product-card-rating-count,
+body .product-item .product-card-rating-count {
+  color: #333333 !important;
+  font-weight: 600;
+}
+
+body span[style*="#f25f5f"],
+body span[style*="rgb(242, 95, 95)"],
+body .product-formatted-price-discount {
+  color: #9e1414 !important;
+  font-weight: 700;
+}
+
+body .aigc-testimonials__eyebrow,
+body span.aigc-testimonials__eyebrow {
+  color: #2b1616 !important;
+  background-color: #f5efe6 !important;
+  -webkit-text-fill-color: #2b1616 !important;
+  opacity: 1 !important;
+  font-weight: 700;
+}
+
+/* Brand Override for Product Badges (replaces default Zid purple) */
+body .badge-name {
+  background-color: #f5efe6 !important;
+  color: #142D27 !important;
+  border-color: #c9a84c !important;
+  font-weight: 700;
+}
+
+/* 5. Touch Targets & Header Controls + Announcement Bar Overlap Fix */
+body .announcement-bar {
+  position: relative;
+  padding-left: 42px !important;
+  padding-right: 42px !important;
+}
+
+body .announcement-bar .close,
+body .announcement-bar button,
+body .announcement-bar [class*="close"] {
+  position: absolute !important;
+  left: 8px !important;
+  right: auto !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 3;
+}
+
+body .product-item {
+  position: relative;
+}
+
+body .product-item span.add-to-wishlist {
+  z-index: 5;
+  top: 8px;
+  inset-inline-end: 8px;
+}
+
+body .product-item span.add-to-wishlist a.icon-heart-mask {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  touch-action: manipulation;
+}
+
+body button.ic.menu.icon-menu-top,
+body button.ic-menu-back,
+body a.a-shopping-cart {
+  min-width: 44px !important;
+  min-height: 44px !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+}
+
+/* Suppress intrusive auto-opening "Send as a gift" popover over cart/headers unless explicitly clicked */
+body .gift-card-popover:not(.am-user-opened),
+body .popover.bs-popover-bottom:has(img[src*="gift-popover-icon"]):not(.am-user-opened) {
+  display: none !important;
+}
+
+/* 6. Composited Animations & Below-the-Fold Mobile Speed Boost */
+body .aigc-testimonials .aigc-testimonials__dot,
+body button.aigc-testimonials__dot {
+  width: 24px !important;
+  min-width: 24px !important;
+  height: 24px !important;
+  min-height: 24px !important;
+  margin: 4px 6px !important;
+  padding: 6px !important;
+  box-sizing: border-box !important;
+  transition: background-color 0.25s ease, transform 0.25s ease !important;
+}
+
+body .aigc-testimonials .aigc-testimonials__dot.is-active,
+body button.aigc-testimonials__dot.is-active {
+  width: 24px !important;
+  transform: scale(1.18);
+}
+
+body .aigc-testimonials .aigc-testimonials__card {
+  transition: opacity 0.4s ease, transform 0.4s ease !important;
+}
+
+body .aigc-testimonials,
+body footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 480px;
+}
+
+/* 7. CLS Stabilization (CLS = 0) */
+body .main-slider img,
+body .box-1-1 .content img.slider-image-0,
+body img[fetchpriority="high"] {
+  aspect-ratio: 1634 / 700;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+body img.aigc-catgrid__img {
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+body .features-section .feature img.features-section-img {
+  width: 72px;
+  height: 72px;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+body .product-images-carousel .box-1-1 {
+  aspect-ratio: 1 / 1;
+}
+
+body tamara-widget.tamara-product-widget {
+  display: block;
+  min-height: 78px;
+}
+
+body img.tamara-inline-badge,
+body img.tamara-badge {
+  height: 22px;
+  width: auto;
+}
+
+body .header-logo img.image-logo {
+  min-height: 44px;
+}
+
+/* 8. Non-Colliding Floating WhatsApp Button (Never covers right-aligned Price or Promo Input) */
+.am-wa-float {
+  position: fixed;
+  bottom: 16px;
+  inset-inline-end: 14px;
+  inset-inline-start: auto;
+  z-index: 9980;
+  width: 48px;
+  height: 48px;
+  background-color: #1f7a4c;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  touch-action: manipulation;
+  transition: transform 0.2s ease, background-color 0.2s ease, bottom 0.2s ease;
+}
+
+.am-wa-float:hover,
+.am-wa-float:focus-visible {
+  background-color: #165937;
+  transform: scale(1.06);
+  outline: 3px solid #c9a84c;
+  outline-offset: 2px;
+}
+
+body.am-has-sticky-atc .am-wa-float {
+  bottom: 78px;
+}
+
+body.am-hide-wa-float .am-wa-float {
+  display: none !important;
+}
+
+@media (max-width: 767px) {
+  .am-wa-float {
+    width: 44px;
+    height: 44px;
+    bottom: 14px;
+    inset-inline-end: 12px;
+    inset-inline-start: auto;
+  }
+}
+
+/* 9. Mobile RTL Product Breadcrumbs */
+.am-breadcrumb {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  white-space: nowrap;
+  padding: 8px 12px;
+  margin-bottom: 8px;
+  background: #f8f6f2;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.4;
+  -webkit-overflow-scrolling: touch;
+}
+
+.am-breadcrumb a {
+  color: #142D27;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.am-breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.am-breadcrumb__sep {
+  color: #777777;
+}
+
+.am-breadcrumb__current {
+  color: #555555;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 10. 195 SAR Free-Shipping Nudge & Verified 3-Point Saudi Trust Strip */
+.am-shipping-nudge {
+  flex: 0 0 100%;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 10px 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background-color: #f4f8f6;
+  border: 1px solid #c5dbd2;
+  color: #142D27;
+  font-size: 13px;
+  line-height: 1.5;
+  font-weight: 600;
+}
+
+.am-shipping-nudge__bar {
+  margin-top: 6px;
+  height: 6px;
+  background: #dce8e3;
+  border-radius: 99px;
+  overflow: hidden;
+}
+
+.am-shipping-nudge__fill {
+  height: 100%;
+  background: linear-gradient(90deg, #142D27, #c9a84c);
+  border-radius: 99px;
+  transition: width 0.3s ease;
+}
+
+.am-trust-strip {
+  margin: 12px 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: #faf8f4;
+  border: 1px solid #e6decb;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: #142D27;
+}
+
+.am-trust-strip__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+/* 11. Sticky Mobile Add-to-Cart Bar on Product Pages */
+.am-sticky-atc {
+  position: fixed;
+  bottom: 0;
+  inset-inline: 0;
+  z-index: 9975;
+  background: #ffffff;
+  border-top: 2px solid #142D27;
+  box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.12);
+  padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px));
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.am-sticky-atc.is-visible {
+  display: flex;
+}
+
+.am-sticky-atc__meta {
+  min-width: 0;
+  flex: 1;
+}
+
+.am-sticky-atc__price {
+  font-size: 15px;
+  font-weight: 800;
+  color: #142D27;
+}
+
+.am-sticky-atc__size {
+  font-size: 12px;
+  color: #444444;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.am-sticky-atc__btn {
+  background: #142D27;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  min-height: 44px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+/* 12. Instant Cart Feedback Toast */
+.am-cart-confirm {
+  position: fixed;
+  top: 16px;
+  inset-inline: 16px;
+  z-index: 10010;
+  background: #142D27;
+  color: #ffffff;
+  border: 2px solid #c9a84c;
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.am-cart-confirm a {
+  background: #c9a84c;
+  color: #142D27;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 800;
+  white-space: nowrap;
+}

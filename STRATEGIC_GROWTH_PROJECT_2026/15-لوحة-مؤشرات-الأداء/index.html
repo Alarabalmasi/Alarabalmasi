@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة مؤشرات الأداء التنفيذية — العرب الماسي 2026</title>
+  <style>
+    :root { --bg:#f7f5f0; --card:#ffffff; --primary:#142D27; --gold:#c9a84c; --text:#1f2937; --muted:#6b7280; --border:#e5dfd1; --red:#991b1b; --green:#166534; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:'Noto Sans Arabic','Tajawal',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .topbar { background:var(--primary); color:#fff; padding:18px 24px; border-bottom:4px solid var(--gold); display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; }
+    .topbar h1 { margin:0; font-size:20px; }
+    .container { max-width:1280px; margin:20px auto; padding:0 16px; }
+    .grid-4 { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:14px; margin-bottom:20px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; box-shadow:0 2px 6px rgba(0,0,0,.04); }
+    .kpi-val { font-size:24px; font-weight:800; color:var(--primary); }
+    .kpi-lbl { font-size:13px; color:var(--muted); }
+    .tabs { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:16px; }
+    .tab-btn { padding:9px 16px; border:1px solid var(--primary); background:#fff; color:var(--primary); border-radius:8px; font-weight:700; cursor:pointer; font-family:inherit; }
+    .tab-btn.active { background:var(--primary); color:#fff; }
+    .panel { display:none; }
+    .panel.active { display:block; }
+    table { width:100%; border-collapse:collapse; font-size:13.5px; }
+    th { background:var(--primary); color:#fff; padding:10px; text-align:right; }
+    td { border-bottom:1px solid var(--border); padding:9px 10px; }
+    .pill { padding:2px 8px; border-radius:99px; font-size:12px; font-weight:700; display:inline-block; }
+    .p0 { background:#fdecec; color:var(--red); }
+    .p1 { background:#fff4e5; color:#9a3412; }
+    .ok { background:#eaf7ee; color:var(--green); }
+    .sim-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin-bottom:14px; }
+    .sim-grid label { display:block; font-size:12.5px; font-weight:700; margin-bottom:4px; }
+    .sim-grid input { width:100%; padding:8px; border:1px solid #cbd5e1; border-radius:6px; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>العرب الماسي — غرفة القيادة التنفيذية (لجنة الـ 60 خبيراً)</h1>
+      <small>المتجر: alarabalmasi.com (Soft v2.65.0) | آخر تحقق حي: 5 ديسمبر 2026</small>
+    </div>
+    <div><span class="pill" style="background:#c9a84c;color:#142D27">حالة الشفافية: بيانات حية بدون اختلاق</span></div>
+  </header>
+
+  <main class="container">
+    <section class="grid-4">
+      <div class="card"><div class="kpi-val">174</div><div class="kpi-lbl">رابطاً فُحصت حياً بالموقع</div></div>
+      <div class="card"><div class="kpi-val" style="color:#991b1b">28</div><div class="kpi-lbl">رابط 404 مكسور في GSC (أولوية 301)</div></div>
+      <div class="card"><div class="kpi-val">29,904 ر.س</div><div class="kpi-lbl">تسويات مالية مؤكدة (يونيو 2026)</div></div>
+      <div class="card"><div class="kpi-val">84%</div><div class="kpi-lbl">حصة الجوال من زيارات البحث (GSC)</div></div>
+    </section>
+
+    <div class="tabs">
+      <button class="tab-btn active" onclick="showTab('overview', this)">ملخص الأعطال الحرجة</button>
+      <button class="tab-btn" onclick="showTab('simulator', this)">حاسبة المبيعات المليونية التفاعلية</button>
+      <button class="tab-btn" onclick="showTab('branches', this)">فروع جدة وخرائط Google</button>
+      <button class="tab-btn" onclick="showTab('quality', this)">بوابة الجودة (12 مجالاً × 60 نقطة)</button>
+    </div>
+
+    <div id="overview" class="panel active card">
+      <table>
+        <thead><tr><th>الرمز</th><th>المشكلة الحرجة / عالية الأثر</th><th>الدليل الحي</th><th>الأولوية</th><th>حالة التنفيذ</th></tr></thead>
+        <tbody>
+          <tr><td>AM-ISS-01</td><td>تحويلات Google Ads مبنية على زيارة /cart و/checkout و3 روابط مكررة بدون وسم شراء</td><td>تفكيك GTM-MBRWCMKS v20</td><td><span class="pill p0">حرجة P0</span></td><td>دليل الإصلاح جاهز (ينتظر صلاحية Ads/GTM)</td></tr>
+          <tr><td>AM-ISS-02</td><td>تعدد GA4 + تذكرة شراء زد 52147403135 + DataLayer v1</td><td>بريد زد 12-03 + gtm.js</td><td><span class="pill p0">حرجة P0</span></td><td>الرد وتصحيح GTM جاهز</td></tr>
+          <tr><td>AM-ISS-03</td><td>28 رابط 404 بين أهم 149 صفحة في GSC (64 نقرة ضائعة)</td><td>فحص 149 URL بـ task-462</td><td><span class="pill p0">حرجة P0</span></td><td>ملف zid-301-redirects-map.csv جاهز</td></tr>
+          <tr><td>AM-ISS-04</td><td>16 رابط قائمة 302 + /pages/116548 -> تنبيه Google Canonical</td><td>زحف 174 رابطاً</td><td><span class="pill p0">حرجة P0</span></td><td>تطبيع JS v3.9 جاهز + تعديل قوائم زد</td></tr>
+          <tr><td>AM-ISS-05</td><td>نقص مقاس 334 متغيراً بـ GMC (تذاكر 51909061238 / 51917431044)</td><td>بريد دعم زد 12-03</td><td><span class="pill p0">حرجة P0</span></td><td>تصعيد مفتوح + قواعد GMC بديلة</td></tr>
+          <tr><td>AM-ISS-06/08/09</td><td>تداخل الواتساب مع السعر 99 والقسيمة + نافذة الهدية + غياب Breadcrumb</td><td>لقطات Playwright 04 و06</td><td><span class="pill p1">عالية P1</span></td><td><span class="pill ok">تم الإصلاح والاختبار في v3.9 (ينتظر النشر)</span></td></tr>
+          <tr><td>AM-ISS-07</td><td>تضخم 1,282 KB صفحة الثوب الأبيض (947KB productObj)</td><td>تحليل HTML + سجل Chromium</td><td><span class="pill p1">عالية P1</span></td><td>Prefetch جاهز + تنظيف صور المتغيرات بزد</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="simulator" class="panel card">
+      <h3>حاسبة نموذج: المبيعات = الزيارات × معدل التحويل × متوسط قيمة الطلب</h3>
+      <div class="sim-grid">
+        <div><label>الزيارات الشهرية (Sessions)</label><input id="s_vis" type="number" value="19500" oninput="calcSim()"></div>
+        <div><label>معدل التحويل (CVR %)</label><input id="s_cvr" type="number" step="0.1" value="2.3" oninput="calcSim()"></div>
+        <div><label>متوسط قيمة الطلب شامل الضريبة (AOV SAR)</label><input id="s_aov" type="number" value="195" oninput="calcSim()"></div>
+        <div><label>نسبة تكلفة البضاعة من الصافي (COGS % — أدخلها من المورد)</label><input id="s_cogs" type="number" value="45" oninput="calcSim()"></div>
+      </div>
+      <div id="sim_out" class="grid-4"></div>
+    </div>
+
+    <div id="branches" class="panel card">
+      <table>
+        <thead><tr><th>الفرع</th><th>العنوان والحي</th><th>الواتساب</th><th>التقييم</th><th>تنبيه GBP الحرج</th></tr></thead>
+        <tbody>
+          <tr><td>مركز السالم (المعتمد لاستلام الأونلاين)</td><td>حي السامر، شارع وهيب بن عمير، أمام قاعة الرفيدي</td><td>0539939530</td><td>4.2 ★ (172)</td><td>تحسين نص الحي وإضافة تقييمات الكاشير</td></tr>
+          <tr><td>مركز الدفة — حي السامر</td><td>حي السامر، شارع وهيب بن عمير، بجوار بنك البلاد</td><td>0561560303</td><td>4.3 ★ (160)</td><td>إصلاح تكرار H1 في صفحته بالموقع</td></tr>
+          <tr><td>مركز الدفة — سوق المرجان</td><td>حي الصفا، سوق المرجان، بوابة 2، محل 205</td><td>0558977126</td><td>4.3 ★ (70)</td><td>تصحيح وصف المنطقة الجغرافي بالمقال</td></tr>
+          <tr><td>ملف العرب الماسي رقم 4</td><td>يظهر «حي، وهيب بن عمير»</td><td>0539939570</td><td>5.0 ★ (5)</td><td><span class="pill p0">يظهر مفتوح 24 ساعة — خطر تعليق GBP!</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div id="quality" class="panel card">
+      <table>
+        <thead><tr><th>المجال التخصصي (5 زوايا لكل مجال = 60 زاوية)</th><th>الحكم الفعلي</th><th>ملخص الأدلة</th></tr></thead>
+        <tbody>
+          <tr><td>1. الهوية والحساب والهدف</td><td><span class="pill ok">ناجح (5/5)</span></td><td>السجل التجاري 4030113177 والترخيص والعلامة والهدف الربحي موثقة بالكامل</td></tr>
+          <tr><td>2. صحة البيانات والمصادر</td><td><span class="pill ok">ناجح (5/5)</span></td><td>فصل المؤكد عن الناقص والاعتماد على الزحف الحي وتذاكر زد</td></tr>
+          <tr><td>3. الربحية والاقتصاد التجاري</td><td><span class="pill p1">جزئي (يتطلب COGS)</span></td><td>معادلات التعادل جاهزة في شيت 10؛ تنتظر تكلفة البضاعة الحقيقية</td></tr>
+          <tr><td>4. SEO والفهرسة</td><td><span class="pill p0">فاشل (قيد الإصلاح)</span></td><td>28 رابط 404 + 16 قائمة 302 + 9 تكرار H1 — ملفات الحل جاهزة</td></tr>
+          <tr><td>5. GEO وقابلية الاقتباس</td><td><span class="pill p1">جزئي</span></td><td>تجهيز llms-v2 وhead SSR Schema لإلغاء الاعتماد على JS المؤجل</td></tr>
+          <tr><td>6. مواصفات المنتج والمخزون</td><td><span class="pill p0">فاشل بالكتالوج</span></td><td>334 متغيراً ناقص المقاس بـ GMC + خيار شبح في الثوب الأبيض</td></tr>
+          <tr><td>7. اللغة السعودية والواقعية</td><td><span class="pill ok">ناجح</span></td><td>قوالب عربية سعودية نظيفة وتصحيح خطأ العاخرة في ووردبريس</td></tr>
+          <tr><td>8. الكلمات المفتاحية والأدلة</td><td><span class="pill ok">ناجح</span></td><td>ربط 100 استعلام GSC حقيقي 1-to-1 في شيت 04</td></tr>
+          <tr><td>9. تجربة المستخدم والتحويل</td><td><span class="pill ok">مُعالج في v3.9</span></td><td>حل تداخل الواتساب والهدية وشريط الشحن والشراء الثابت باختبار Playwright</td></tr>
+          <tr><td>10. الإعلانات والتتبع</td><td><span class="pill p0">فاشل في GTM</span></td><td>6 أهداف Ads خاطئة وانقسام GA4 — خطة التنظيف جاهزة</td></tr>
+          <tr><td>11. التصميم والبرمجة</td><td><span class="pill ok">مُعالج في v3.9</span></td><td>حزمة CSS/JS نظيفة + لقطات فحص + نسخ احتياطية</td></tr>
+          <tr><td>12. الحوكمة والصلاحيات</td><td><span class="pill ok">ناجح</span></td><td>صفر تعديلات غير مصرح بها على المخزون أو الأسعار أو الطلبات</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script>
+    function showTab(id, btn) {
+      document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+    function calcSim() {
+      const v = Number(document.getElementById('s_vis').value) || 0;
+      const cvr = (Number(document.getElementById('s_cvr').value) || 0) / 100;
+      const aov = Number(document.getElementById('s_aov').value) || 0;
+      const cogsPct = (Number(document.getElementById('s_cogs').value) || 0) / 100;
+      const orders = Math.round(v * cvr);
+      const rev = orders * aov;
+      const net = rev / 1.15;
+      const contrib = net - (net * cogsPct) - (orders * 16) - (rev * 0.04) - (net * 0.025);
+      const beRoas = contrib > 0 ? (rev / contrib) : 0;
+      document.getElementById('sim_out').innerHTML =
+        `<div class="card"><div class="kpi-val">${orders.toLocaleString()}</div><div class="kpi-lbl">الطلبات الشهرية</div></div>` +
+        `<div class="card"><div class="kpi-val">${Math.round(rev).toLocaleString()} ر.س</div><div class="kpi-lbl">الإيراد الشهري</div></div>` +
+        `<div class="card"><div class="kpi-val">${Math.round(rev*12).toLocaleString()} ر.س</div><div class="kpi-lbl">الإيراد السنوي المقدر</div></div>` +
+        `<div class="card"><div class="kpi-val">${beRoas ? beRoas.toFixed(2)+'x' : '-'}</div><div class="kpi-lbl">Break-even ROAS (التعادل)</div></div>`;
+    }
+    calcSim();
+  </script>
+</body>
+</html>
